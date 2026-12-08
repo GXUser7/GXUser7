@@ -1,0 +1,452 @@
+{
+ "key": "9e95b29d",
+ "stars": 37,
+ "contributions": 875,
+ "repos": 13,
+ "followers": 5,
+ "languages": [
+  [
+   "Kotlin",
+   12379363
+  ],
+  [
+   "TypeScript",
+   2257552
+  ],
+  [
+   "JavaScript",
+   1688185
+  ],
+  [
+   "Jupyter Notebook",
+   1313099
+  ],
+  [
+   "Go",
+   1181506
+  ],
+  [
+   "C++",
+   1124377
+  ],
+  [
+   "Rust",
+   1012457
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 3,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 20,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 11,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": true
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 7,
+  "longest": 32
+ },
+ "pins": [
+  {
+   "name": "yumi",
+   "url": "https://github.com/GXUser7/yumi",
+   "text": "Yumi — Android VPN client on the Xray core, dressed in Material 3 Expressive. It fixes itself, so you don't have to.",
+   "fork": false,
+   "stars": 24,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-tv",
+    "hysteria2",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-you",
+    "proxy",
+    "reality",
+    "v2ray"
+   ]
+  },
+  {
+   "name": "yumi-desktop",
+   "url": "https://github.com/GXUser7/yumi-desktop",
+   "text": "Yumi Desktop - the Windows port of Yumi: an Xray VPN client built to look and behave like the phone and TV versions rather than like a settings dialog. Beta.",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "claude",
+    "compose-multiplatform",
+    "dns-leak-protection",
+    "geolocation",
+    "golang",
+    "hysteria2",
+    "kill-switch",
+    "kotlin",
+    "linux",
+    "macos"
+   ]
+  },
+  {
+   "name": "YouCloud",
+   "url": "https://github.com/GXUser7/YouCloud",
+   "text": "Опенсорс-плеер для Android: SoundCloud, Яндекс Музыка, YouTube Music и Spotify в одной медиатеке, друзья, музыкальный чат и офлайн-режим. Матовый Material 3 Expressive",
+   "fork": false,
+   "stars": 7,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "exoplayer",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-you",
+    "media3",
+    "music-player",
+    "offline-music",
+    "soundcloud"
+   ]
+  },
+  {
+   "name": "Masaki",
+   "url": "https://github.com/GXUser7/Masaki",
+   "text": "Браузер для Windows на Chromium: матовое стекло, Material 3 Expressive, свои пароли и passkey, синхронизация через Google Диск",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "browser",
+    "chromium",
+    "electron",
+    "material-design",
+    "passkeys",
+    "windows"
+   ]
+  },
+  {
+   "name": "Lumi-launcher",
+   "url": "https://github.com/GXUser7/Lumi-launcher",
+   "text": "Lumi Launcher (раньше Yumi Launcher) — Minecraft, сборки, моды и серверы.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "compose-desktop",
+    "compose-multiplatform",
+    "curseforge",
+    "elyby",
+    "fabric",
+    "forge",
+    "kotlin",
+    "launcher",
+    "material-3-expressive",
+    "material3"
+   ]
+  },
+  {
+   "name": "Rika",
+   "url": "https://github.com/GXUser7/Rika",
+   "text": "Fast, lightweight Windows file explorer in Material 3 Expressive written in Rust (tao + wry + WebView2) — OKLCH themes, wallpaper glass, 7-Zip/ZIP/RAR, SMB/WebDAV, Google Drive, folder analytics & auto-updates.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "7zip",
+    "desktop-app",
+    "file-explorer",
+    "file-manager",
+    "google-drive",
+    "lightweight",
+    "material-3-expressive",
+    "material-design-3",
+    "oklch",
+    "rust"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "yumi",
+   "url": "https://github.com/GXUser7/yumi",
+   "text": "Yumi — Android VPN client on the Xray core, dressed in Material 3 Expressive. It fixes itself, so you don't have to.",
+   "fork": false,
+   "stars": 24,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-tv",
+    "hysteria2",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-you",
+    "proxy",
+    "reality",
+    "v2ray"
+   ]
+  },
+  {
+   "name": "YouCloud",
+   "url": "https://github.com/GXUser7/YouCloud",
+   "text": "Опенсорс-плеер для Android: SoundCloud, Яндекс Музыка, YouTube Music и Spotify в одной медиатеке, друзья, музыкальный чат и офлайн-режим. Матовый Material 3 Expressive",
+   "fork": false,
+   "stars": 7,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "exoplayer",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-you",
+    "media3",
+    "music-player",
+    "offline-music",
+    "soundcloud"
+   ]
+  },
+  {
+   "name": "yumi-desktop",
+   "url": "https://github.com/GXUser7/yumi-desktop",
+   "text": "Yumi Desktop - the Windows port of Yumi: an Xray VPN client built to look and behave like the phone and TV versions rather than like a settings dialog. Beta.",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": [
+    "claude",
+    "compose-multiplatform",
+    "dns-leak-protection",
+    "geolocation",
+    "golang",
+    "hysteria2",
+    "kill-switch",
+    "kotlin",
+    "linux",
+    "macos"
+   ]
+  },
+  {
+   "name": "Masaki",
+   "url": "https://github.com/GXUser7/Masaki",
+   "text": "Браузер для Windows на Chromium: матовое стекло, Material 3 Expressive, свои пароли и passkey, синхронизация через Google Диск",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "browser",
+    "chromium",
+    "electron",
+    "material-design",
+    "passkeys",
+    "windows"
+   ]
+  },
+  {
+   "name": "Rika",
+   "url": "https://github.com/GXUser7/Rika",
+   "text": "Fast, lightweight Windows file explorer in Material 3 Expressive written in Rust (tao + wry + WebView2) — OKLCH themes, wallpaper glass, 7-Zip/ZIP/RAR, SMB/WebDAV, Google Drive, folder analytics & auto-updates.",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "7zip",
+    "desktop-app",
+    "file-explorer",
+    "file-manager",
+    "google-drive",
+    "lightweight",
+    "material-3-expressive",
+    "material-design-3",
+    "oklch",
+    "rust"
+   ]
+  },
+  {
+   "name": "YumiSwitch",
+   "url": "https://github.com/GXUser7/YumiSwitch",
+   "text": "Нативный автономный VPN-клиент для Nintendo Switch (Atmosphere CFW, HOS 19.x / 20.0+)",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "backend",
+   "url": "https://github.com/GXUser7/backend",
+   "text": "Backend component for Remnawave. Learn more at https://docs.rw",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "GXUser7",
+   "url": "https://github.com/GXUser7/GXUser7",
+   "text": "DanyaKukich (Yumi Group) — Material 3 Expressive apps, systems & AI-native engineering",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "quark-kmp",
+   "url": "https://github.com/GXUser7/quark-kmp",
+   "text": "Kotlin Multiplatform desktop port of quark audio player",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Lumi-launcher",
+   "url": "https://github.com/GXUser7/Lumi-launcher",
+   "text": "Lumi Launcher (раньше Yumi Launcher) — Minecraft, сборки, моды и серверы.",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "compose-desktop",
+    "compose-multiplatform",
+    "curseforge",
+    "elyby",
+    "fabric",
+    "forge",
+    "kotlin",
+    "launcher",
+    "material-3-expressive",
+    "material3"
+   ]
+  },
+  {
+   "name": "crispy-octo-doodle",
+   "url": "https://github.com/GXUser7/crispy-octo-doodle",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "FastFix",
+   "url": "https://github.com/GXUser7/FastFix",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "DeepseekChatToAgent",
+   "url": "https://github.com/GXUser7/DeepseekChatToAgent",
+   "text": "Локальный веб-интерфейс к DeepSeek: потоковый чат, размышления, поиск и терминал с явным подтверждением команд. Работает на вашей сессии chat.deepseek.com, без API-ключа.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "chatbot",
+    "cli",
+    "deepseek",
+    "javascript",
+    "llm",
+    "material-design",
+    "python",
+    "terminal",
+    "web-ui"
+   ]
+  }
+ ]
+}

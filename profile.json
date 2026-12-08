@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "login": "GXUser7",
+  "seed": "#C7C051",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "DanyaKukich",
+    "subtitle": "Material 3 Expressive apps, browsers & tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "palette",
+        "label": "Yumi Group"
+      },
+      {
+        "icon": "brand:android",
+        "label": "Android · Windows · Web"
+      }
+    ]
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/MaterialYouCloud"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "palette",
+        "label": "Building frosted Material 3 Expressive apps under Yumi Group"
+      },
+      {
+        "icon": "brand:android",
+        "label": "Pixel 9 Pro XL"
+      },
+      {
+        "icon": "laptop_windows",
+        "label": "Ryzen 7 5700U · 16GB RAM  /  Xeon E5-2696 v3 · 48GB RAM"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:go",
+            "label": "Go"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          }
+        ]
+      },
+      {
+        "title": "UI & Frameworks",
+        "items": [
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "Jetpack Compose"
+          },
+          {
+            "icon": "brand:svelte",
+            "label": "Svelte"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:electron",
+            "label": "Electron"
+          }
+        ]
+      },
+      {
+        "title": "Tools & Infra",
+        "items": [
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "yumi",
+      "YouCloud",
+      "Masaki",
+      "Rika"
+    ],
+    "overrides": {
+      "yumi": {
+        "icon": "shield",
+        "shape": "cookie",
+        "text": "Self-healing Android & TV VPN client on Xray core in Material 3 Expressive."
+      },
+      "YouCloud": {
+        "icon": "music_note",
+        "shape": "clover",
+        "text": "SoundCloud, Yandex, YouTube & Spotify in one frosted M3E player."
+      },
+      "Masaki": {
+        "icon": "public",
+        "shape": "sunny",
+        "text": "Frosted-glass Chromium browser with passkeys & Google Drive sync."
+      },
+      "Rika": {
+        "icon": "folder_open",
+        "shape": "flower",
+        "text": "Lightweight Rust file explorer for Windows with OKLCH wallpaper glass."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Yumi Group",
+        "url": "https://yumi.inkerror67.workers.dev",
+        "style": "filled"
+      },
+      {
+        "icon": "music_note",
+        "label": "YouCloud Web",
+        "url": "https://youcloud.inkerror67.workers.dev",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/GXUser7?tab=repositories",
+        "style": "tonal"
+      }
+    ],
+    "card": true
+  }
+}
