@@ -1,8 +1,8 @@
 {
- "key": "ffd207ea",
+ "key": "bba8d571",
  "stars": 37,
  "contributions": 880,
- "repos": 13,
+ "repos": 12,
  "followers": 5,
  "languages": [
   [
@@ -26,12 +26,12 @@
    1182619
   ],
   [
-   "C++",
-   1124377
-  ],
-  [
    "Rust",
    826885
+  ],
+  [
+   "Svelte",
+   529890
   ]
  ],
  "days": [
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 34
  },
  "pins": [
@@ -357,15 +361,6 @@
     "oklch",
     "rust"
    ]
-  },
-  {
-   "name": "YumiSwitch",
-   "url": "https://github.com/GXUser7/YumiSwitch",
-   "text": "Нативный автономный VPN-клиент для Nintendo Switch (Atmosphere CFW, HOS 19.x / 20.0+)",
-   "fork": false,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
   },
   {
    "name": "backend",
