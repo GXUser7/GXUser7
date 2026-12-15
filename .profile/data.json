@@ -1,13 +1,13 @@
 {
- "key": "54b4181e",
- "stars": 39,
- "contributions": 895,
- "repos": 12,
+ "key": "e6d1dc6f",
+ "stars": 40,
+ "contributions": 901,
+ "repos": 13,
  "followers": 5,
  "languages": [
   [
    "Kotlin",
-   12354277
+   13496391
   ],
   [
    "TypeScript",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 5,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 34
  },
  "pins": [
@@ -137,7 +141,7 @@
    "url": "https://github.com/GXUser7/yumi",
    "text": "Yumi — Android VPN client on the Xray core, dressed in Material 3 Expressive. It fixes itself, so you don't have to.",
    "fork": false,
-   "stars": 25,
+   "stars": 26,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -209,26 +213,6 @@
    ]
   },
   {
-   "name": "Lumi-launcher",
-   "url": "https://github.com/GXUser7/Lumi-launcher",
-   "text": "Lumi Launcher (раньше Yumi Launcher) — Minecraft, сборки, моды и серверы.",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": [
-    "compose-desktop",
-    "compose-multiplatform",
-    "curseforge",
-    "elyby",
-    "fabric",
-    "forge",
-    "kotlin",
-    "launcher",
-    "material-3-expressive",
-    "material3"
-   ]
-  },
-  {
    "name": "Rika",
    "url": "https://github.com/GXUser7/Rika",
    "text": "Fast, lightweight Windows file explorer in Material 3 Expressive written in Rust (tao + wry + WebView2) — OKLCH themes, wallpaper glass, 7-Zip/ZIP/RAR, SMB/WebDAV, Google Drive, folder analytics & auto-updates.",
@@ -247,6 +231,15 @@
     "oklch",
     "rust"
    ]
+  },
+  {
+   "name": "Koma",
+   "url": "https://github.com/GXUser7/Koma",
+   "text": "Android manga reader with Material 3 Expressive and on-device OCR + LLM translation",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
   }
  ],
  "all": [
@@ -255,7 +248,7 @@
    "url": "https://github.com/GXUser7/yumi",
    "text": "Yumi — Android VPN client on the Xray core, dressed in Material 3 Expressive. It fixes itself, so you don't have to.",
    "fork": false,
-   "stars": 25,
+   "stars": 26,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -345,6 +338,15 @@
     "oklch",
     "rust"
    ]
+  },
+  {
+   "name": "Koma",
+   "url": "https://github.com/GXUser7/Koma",
+   "text": "Android manga reader with Material 3 Expressive and on-device OCR + LLM translation",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "backend",
