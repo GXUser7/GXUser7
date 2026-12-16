@@ -1,13 +1,13 @@
 {
- "key": "e6d1dc6f",
- "stars": 40,
- "contributions": 901,
+ "key": "21fcecd3",
+ "stars": 41,
+ "contributions": 905,
  "repos": 13,
  "followers": 5,
  "languages": [
   [
    "Kotlin",
-   13496391
+   13528119
   ],
   [
    "TypeScript",
@@ -15,7 +15,7 @@
   ],
   [
    "JavaScript",
-   1514654
+   1540351
   ],
   [
    "Jupyter Notebook",
@@ -27,7 +27,7 @@
   ],
   [
    "Rust",
-   826885
+   854003
   ],
   [
    "Svelte",
@@ -121,11 +121,15 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 9,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -237,7 +241,7 @@
    "url": "https://github.com/GXUser7/Koma",
    "text": "Android manga reader with Material 3 Expressive and on-device OCR + LLM translation",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Kotlin",
    "topics": []
   }
@@ -320,6 +324,15 @@
    ]
   },
   {
+   "name": "Koma",
+   "url": "https://github.com/GXUser7/Koma",
+   "text": "Android manga reader with Material 3 Expressive and on-device OCR + LLM translation",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "Rika",
    "url": "https://github.com/GXUser7/Rika",
    "text": "Fast, lightweight Windows file explorer in Material 3 Expressive written in Rust (tao + wry + WebView2) — OKLCH themes, wallpaper glass, 7-Zip/ZIP/RAR, SMB/WebDAV, Google Drive, folder analytics & auto-updates.",
@@ -338,15 +351,6 @@
     "oklch",
     "rust"
    ]
-  },
-  {
-   "name": "Koma",
-   "url": "https://github.com/GXUser7/Koma",
-   "text": "Android manga reader with Material 3 Expressive and on-device OCR + LLM translation",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   },
   {
    "name": "backend",
