@@ -1,5 +1,5 @@
 {
- "key": "b0eb49d",
+ "key": "ca28dadd",
  "stars": 41,
  "contributions": 909,
  "repos": 13,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 34
  },
  "pins": [
