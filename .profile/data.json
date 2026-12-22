@@ -1,5 +1,5 @@
 {
- "key": "ca28dadd",
+ "key": "92afd51e",
  "stars": 41,
  "contributions": 909,
  "repos": 13,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
