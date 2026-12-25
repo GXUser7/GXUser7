@@ -1,7 +1,7 @@
 {
- "key": "1ccb9d2b",
- "stars": 45,
- "contributions": 937,
+ "key": "8ff02a89",
+ "stars": 46,
+ "contributions": 938,
  "repos": 13,
  "followers": 5,
  "languages": [
@@ -11,11 +11,11 @@
   ],
   [
    "TypeScript",
-   2053591
+   2491731
   ],
   [
    "JavaScript",
-   1546398
+   1768200
   ],
   [
    "Go",
@@ -27,7 +27,7 @@
   ],
   [
    "Rust",
-   854003
+   955737
   ],
   [
    "Svelte",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 13,
     "day": 25,
     "today": true
    },
@@ -213,7 +213,7 @@
    "url": "https://github.com/GXUser7/Masaki",
    "text": "Браузер для Windows на Chromium: матовое стекло, Material 3 Expressive, свои пароли и passkey, синхронизация через Google Диск",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "TypeScript",
    "topics": [
     "browser",
@@ -296,6 +296,22 @@
    ]
   },
   {
+   "name": "Masaki",
+   "url": "https://github.com/GXUser7/Masaki",
+   "text": "Браузер для Windows на Chromium: матовое стекло, Material 3 Expressive, свои пароли и passkey, синхронизация через Google Диск",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [
+    "browser",
+    "chromium",
+    "electron",
+    "material-design",
+    "passkeys",
+    "windows"
+   ]
+  },
+  {
    "name": "yumi-desktop",
    "url": "https://github.com/GXUser7/yumi-desktop",
    "text": "Yumi Desktop - the Windows port of Yumi: an Xray VPN client built to look and behave like the phone and TV versions rather than like a settings dialog. Beta.",
@@ -313,22 +329,6 @@
     "kotlin",
     "linux",
     "macos"
-   ]
-  },
-  {
-   "name": "Masaki",
-   "url": "https://github.com/GXUser7/Masaki",
-   "text": "Браузер для Windows на Chromium: матовое стекло, Material 3 Expressive, свои пароли и passkey, синхронизация через Google Диск",
-   "fork": false,
-   "stars": 2,
-   "language": "TypeScript",
-   "topics": [
-    "browser",
-    "chromium",
-    "electron",
-    "material-design",
-    "passkeys",
-    "windows"
    ]
   },
   {
