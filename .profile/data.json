@@ -1,6 +1,6 @@
 {
- "key": "68bb3f93",
- "stars": 46,
+ "key": "b96fceb0",
+ "stars": 47,
  "contributions": 941,
  "repos": 13,
  "followers": 5,
@@ -133,7 +133,7 @@
    "url": "https://github.com/GXUser7/yumi",
    "text": "Yumi — Android VPN client on the Xray core, dressed in Material 3 Expressive. It fixes itself, so you don't have to.",
    "fork": false,
-   "stars": 26,
+   "stars": 27,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -240,7 +240,7 @@
    "url": "https://github.com/GXUser7/yumi",
    "text": "Yumi — Android VPN client on the Xray core, dressed in Material 3 Expressive. It fixes itself, so you don't have to.",
    "fork": false,
-   "stars": 26,
+   "stars": 27,
    "language": "Kotlin",
    "topics": [
     "android",
