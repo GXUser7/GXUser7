@@ -1,9 +1,9 @@
 {
- "key": "910930f8",
- "stars": 51,
+ "key": "8aac44da",
+ "stars": 52,
  "contributions": 942,
  "repos": 13,
- "followers": 4,
+ "followers": 5,
  "languages": [
   [
    "Kotlin",
@@ -197,7 +197,7 @@
    "url": "https://github.com/GXUser7/YouCloud",
    "text": "Опенсорс-плеер для Android: SoundCloud, Яндекс Музыка, YouTube Music и Spotify в одной медиатеке, друзья, музыкальный чат и офлайн-режим. Матовый Material 3 Expressive",
    "fork": false,
-   "stars": 16,
+   "stars": 17,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -284,7 +284,7 @@
    "url": "https://github.com/GXUser7/YouCloud",
    "text": "Опенсорс-плеер для Android: SoundCloud, Яндекс Музыка, YouTube Music и Spotify в одной медиатеке, друзья, музыкальный чат и офлайн-режим. Матовый Material 3 Expressive",
    "fork": false,
-   "stars": 16,
+   "stars": 17,
    "language": "Kotlin",
    "topics": [
     "android",
